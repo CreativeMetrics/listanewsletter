@@ -1,9 +1,11 @@
 name: Test
+
 on:
   workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
-	steps:
-	- name: Run
-	  run: echo "Funge"
+    steps:
+      - name: Run
+        run: echo "Funge"
