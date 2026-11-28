@@ -3,7 +3,7 @@ name: Archivio Newsletter
 on:
   schedule:
     - cron: '0 0 * * *' # Gira ogni notte
-  workflow_dispatch:     # Mantiene il tasto per l'invio manuale
+  workflow_dispatch:    # Mantiene il tasto per l'invio manuale
 
 jobs:
   aggiorna:
@@ -11,15 +11,15 @@ jobs:
     # Diamo il permesso all'azione di scrivere i file nella repo
     permissions:
       contents: write
-    
+
     steps:
       - name: Checkout del codice
         uses: actions/checkout@v4
 
       - name: Setup Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.16'
+          python-version: '3.13'
 
       - name: Installa librerie
         run: pip install requests
